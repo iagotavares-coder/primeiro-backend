@@ -1,0 +1,6 @@
+@LogisticaAPI_HostAddress = http://localhost:5142
+
+GET {{LogisticaAPI_HostAddress}}/swagger/
+Accept: application/json
+
+###
